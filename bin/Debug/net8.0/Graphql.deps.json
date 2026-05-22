@@ -1,0 +1,1106 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Graphql/1.0.0": {
+        "dependencies": {
+          "HotChocolate.AspNetCore": "16.0.9",
+          "Microsoft.AspNetCore.OpenApi": "8.0.25",
+          "Swashbuckle.AspNetCore": "6.6.2"
+        },
+        "runtime": {
+          "Graphql.dll": {}
+        }
+      },
+      "ChilliCream.Nitro.App/31.0.0": {
+        "dependencies": {
+          "Yarp.ReverseProxy": "2.3.0"
+        },
+        "runtime": {
+          "lib/net8.0/ChilliCream.Nitro.App.dll": {
+            "assemblyVersion": "31.0.0.0",
+            "fileVersion": "31.0.0.0"
+          }
+        }
+      },
+      "GreenDonut/16.0.9": {
+        "dependencies": {
+          "GreenDonut.Abstractions": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/GreenDonut.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "GreenDonut.Abstractions/16.0.9": {
+        "runtime": {
+          "lib/net8.0/GreenDonut.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "GreenDonut.Data/16.0.9": {
+        "dependencies": {
+          "GreenDonut": "16.0.9",
+          "GreenDonut.Data.Abstractions": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/GreenDonut.Data.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "GreenDonut.Data.Abstractions/16.0.9": {
+        "dependencies": {
+          "GreenDonut.Abstractions": "16.0.9",
+          "GreenDonut.Data.Primitives": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/GreenDonut.Data.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "GreenDonut.Data.Primitives/16.0.9": {
+        "runtime": {
+          "lib/net8.0/GreenDonut.Data.Primitives.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Authorization": "16.0.9",
+          "HotChocolate.CostAnalysis": "16.0.9",
+          "HotChocolate.Execution.Projections": "16.0.9",
+          "HotChocolate.Types": "16.0.9",
+          "HotChocolate.Types.CursorPagination": "16.0.9",
+          "HotChocolate.Types.CursorPagination.Extensions": "16.0.9",
+          "HotChocolate.Types.Mutations": "16.0.9",
+          "HotChocolate.Types.Queries": "16.0.9",
+          "HotChocolate.Validation": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Abstractions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Abstractions": "16.0.9",
+          "HotChocolate.Language": "16.0.9",
+          "HotChocolate.Primitives": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.AspNetCore/16.0.9": {
+        "dependencies": {
+          "ChilliCream.Nitro.App": "31.0.0",
+          "HotChocolate": "16.0.9",
+          "HotChocolate.AspNetCore.Pipeline": "16.0.9",
+          "HotChocolate.Subscriptions.InMemory": "16.0.9",
+          "HotChocolate.Transport.Formatters": "16.0.9",
+          "HotChocolate.Transport.Sockets": "16.0.9",
+          "HotChocolate.Types.Scalars.Upload": "16.0.9",
+          "HotChocolate.Utilities.DependencyInjection": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.AspNetCore.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.AspNetCore.Pipeline/16.0.9": {
+        "dependencies": {
+          "ChilliCream.Nitro.App": "31.0.0",
+          "HotChocolate.Caching.Memory": "16.0.9",
+          "HotChocolate.PersistedOperations.Abstractions": "16.0.9",
+          "HotChocolate.Transport.Formatters": "16.0.9",
+          "HotChocolate.Transport.Sockets": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.AspNetCore.Pipeline.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Authorization/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Types": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Authorization.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Caching.Memory/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Caching.Memory.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.CostAnalysis/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Types": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.CostAnalysis.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Execution.Abstractions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Features": "16.0.9",
+          "HotChocolate.Language.SyntaxTree": "16.0.9",
+          "HotChocolate.Language.Web": "16.0.9",
+          "HotChocolate.Primitives": "16.0.9",
+          "HotChocolate.Text.Json": "16.0.9",
+          "HotChocolate.Types.Abstractions": "16.0.9",
+          "HotChocolate.Utilities.Tasks": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Execution.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Execution.Configuration.Abstractions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Abstractions": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Execution.Configuration.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Execution.Operation.Abstractions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Features": "16.0.9",
+          "HotChocolate.Types.Abstractions": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Execution.Operation.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Execution.Pipeline/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Abstractions": "16.0.9",
+          "HotChocolate.Validation": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Execution.Pipeline.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Execution.Projections/16.0.9": {
+        "dependencies": {
+          "GreenDonut.Data": "16.0.9",
+          "GreenDonut.Data.Abstractions": "16.0.9",
+          "GreenDonut.Data.Primitives": "16.0.9",
+          "HotChocolate.Types": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Execution.Projections.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Features/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Features.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Fusion.Language/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Fusion.Language.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Fusion.Utilities/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Abstractions": "16.0.9",
+          "HotChocolate.Fusion.Language": "16.0.9",
+          "HotChocolate.Language": "16.0.9",
+          "HotChocolate.Types.Abstractions": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Fusion.Utilities.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Language/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Language.SyntaxTree": "16.0.9",
+          "HotChocolate.Language.Utf8": "16.0.9",
+          "HotChocolate.Language.Visitors": "16.0.9",
+          "HotChocolate.Language.Web": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Language.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Language.SyntaxTree/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Utilities.Buffers": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Language.SyntaxTree.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Language.Utf8/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Language.SyntaxTree": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Language.Utf8.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Language.Visitors/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Language.SyntaxTree": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Language.Visitors.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Language.Web/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Language.Utf8": "16.0.9",
+          "HotChocolate.Language.Visitors": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Language.Web.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.PersistedOperations.Abstractions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Abstractions": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.PersistedOperations.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.PersistedOperations.Pipeline/16.0.9": {
+        "dependencies": {
+          "HotChocolate.PersistedOperations.Abstractions": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.PersistedOperations.Pipeline.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Primitives/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Language": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Primitives.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Subscriptions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Abstractions": "16.0.9",
+          "HotChocolate.Execution.Configuration.Abstractions": "16.0.9",
+          "HotChocolate.Utilities": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Subscriptions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Subscriptions.InMemory/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Configuration.Abstractions": "16.0.9",
+          "HotChocolate.Subscriptions": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Subscriptions.InMemory.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Text.Json/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Text.Json.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Transport.Formatters/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Abstractions": "16.0.9",
+          "HotChocolate.Utilities.Buffers": "16.0.9",
+          "HotChocolate.Utilities.Tasks": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Transport.Formatters.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Transport.Sockets/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Transport.Sockets.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types/16.0.9": {
+        "dependencies": {
+          "GreenDonut": "16.0.9",
+          "GreenDonut.Data.Primitives": "16.0.9",
+          "HotChocolate.Abstractions": "16.0.9",
+          "HotChocolate.Caching.Memory": "16.0.9",
+          "HotChocolate.Execution.Abstractions": "16.0.9",
+          "HotChocolate.Execution.Configuration.Abstractions": "16.0.9",
+          "HotChocolate.Execution.Operation.Abstractions": "16.0.9",
+          "HotChocolate.Execution.Pipeline": "16.0.9",
+          "HotChocolate.Features": "16.0.9",
+          "HotChocolate.Fusion.Language": "16.0.9",
+          "HotChocolate.Fusion.Utilities": "16.0.9",
+          "HotChocolate.PersistedOperations.Abstractions": "16.0.9",
+          "HotChocolate.PersistedOperations.Pipeline": "16.0.9",
+          "HotChocolate.Text.Json": "16.0.9",
+          "HotChocolate.Transport.Formatters": "16.0.9",
+          "HotChocolate.Types.Abstractions": "16.0.9",
+          "HotChocolate.Utilities": "16.0.9",
+          "HotChocolate.Utilities.Base36": "16.0.9",
+          "HotChocolate.Utilities.DependencyInjection": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.Abstractions/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Features": "16.0.9",
+          "HotChocolate.Primitives": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.Abstractions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.CursorPagination/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Configuration.Abstractions": "16.0.9",
+          "HotChocolate.Types": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.CursorPagination.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.CursorPagination.Extensions/16.0.9": {
+        "dependencies": {
+          "GreenDonut.Data": "16.0.9",
+          "HotChocolate.Types.CursorPagination": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.CursorPagination.Extensions.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.Errors/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Types": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.Errors.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.Mutations/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Types": "16.0.9",
+          "HotChocolate.Types.Errors": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.Mutations.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.Queries/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Types": "16.0.9",
+          "HotChocolate.Types.Errors": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.Queries.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Types.Scalars.Upload/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Types": "16.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Types.Scalars.Upload.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Utilities/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Utilities.Buffers": "16.0.9",
+          "HotChocolate.Utilities.Tasks": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Utilities.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Utilities.Base36/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Buffers.Text.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Utilities.Buffers/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Buffers.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Utilities.DependencyInjection/16.0.9": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Utilities.DependencyInjection.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Utilities.Tasks/16.0.9": {
+        "runtime": {
+          "lib/net8.0/HotChocolate.Utilities.Tasks.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "HotChocolate.Validation/16.0.9": {
+        "dependencies": {
+          "HotChocolate.Execution.Abstractions": "16.0.9",
+          "HotChocolate.Types.Abstractions": "16.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/HotChocolate.Validation.dll": {
+            "assemblyVersion": "16.0.9.0",
+            "fileVersion": "16.0.9.0"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.OpenApi/8.0.25": {
+        "dependencies": {
+          "Microsoft.OpenApi": "1.6.14"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.OpenApi.dll": {
+            "assemblyVersion": "8.0.25.0",
+            "fileVersion": "8.0.2526.11225"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.OpenApi/1.6.14": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.OpenApi.dll": {
+            "assemblyVersion": "1.6.14.0",
+            "fileVersion": "1.6.14.0"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore/6.6.2": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "6.6.2",
+          "Swashbuckle.AspNetCore.SwaggerGen": "6.6.2",
+          "Swashbuckle.AspNetCore.SwaggerUI": "6.6.2"
+        }
+      },
+      "Swashbuckle.AspNetCore.Swagger/6.6.2": {
+        "dependencies": {
+          "Microsoft.OpenApi": "1.6.14"
+        },
+        "runtime": {
+          "lib/net8.0/Swashbuckle.AspNetCore.Swagger.dll": {
+            "assemblyVersion": "6.6.2.0",
+            "fileVersion": "6.6.2.401"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerGen/6.6.2": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "6.6.2"
+        },
+        "runtime": {
+          "lib/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
+            "assemblyVersion": "6.6.2.0",
+            "fileVersion": "6.6.2.401"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerUI/6.6.2": {
+        "runtime": {
+          "lib/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
+            "assemblyVersion": "6.6.2.0",
+            "fileVersion": "6.6.2.401"
+          }
+        }
+      },
+      "System.IO.Hashing/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.IO.Hashing.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "Yarp.ReverseProxy/2.3.0": {
+        "dependencies": {
+          "System.IO.Hashing": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Yarp.ReverseProxy.dll": {
+            "assemblyVersion": "2.3.0.0",
+            "fileVersion": "2.300.25.12702"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Graphql/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ChilliCream.Nitro.App/31.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-suGyIdSFNL5oglZXA1bX5RdyiMIAHRg6x7T4uA5MeK/NBoBTUKrV8Sw7na75ERSiK92eER8ClR/1qquUaJQWIw==",
+      "path": "chillicream.nitro.app/31.0.0",
+      "hashPath": "chillicream.nitro.app.31.0.0.nupkg.sha512"
+    },
+    "GreenDonut/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1lcpDMtL3VbC/CMIk3cTbGQ1pSt8of8JxG1UpqgN0URFEkz3vw0YETBTMnL0kZrQGTJ+PNY5sHYW0HDxjGtjhQ==",
+      "path": "greendonut/16.0.9",
+      "hashPath": "greendonut.16.0.9.nupkg.sha512"
+    },
+    "GreenDonut.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CXrAXnfOmF77o37qY6g8lnLfhu34Kdmny4g0m6AXZvM1MvAXliNvk6hOSx0ULN425hyGqIk4hcXQBE8K19PSgQ==",
+      "path": "greendonut.abstractions/16.0.9",
+      "hashPath": "greendonut.abstractions.16.0.9.nupkg.sha512"
+    },
+    "GreenDonut.Data/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-j6GvSqiIfkc6BLCLvEzDR4PFI6mmkY7uWc5H0kGHOmuJntIk+n26lJjT2rNiou7Cruuigw+qysiHCWLQ8ZWrXw==",
+      "path": "greendonut.data/16.0.9",
+      "hashPath": "greendonut.data.16.0.9.nupkg.sha512"
+    },
+    "GreenDonut.Data.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dxsqI9WhFAlv66xG/Dctrws1eSX1ntYtvycB3SV38XtOflLIiyA/xAb0SU52qOTjfBrUb5ejaJhXBlUq7XdU+A==",
+      "path": "greendonut.data.abstractions/16.0.9",
+      "hashPath": "greendonut.data.abstractions.16.0.9.nupkg.sha512"
+    },
+    "GreenDonut.Data.Primitives/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TGtkKFT4fNPCGGE42vKnXZhFeEeBRBRR3qk7WG03NNNB0aYRWQHxpBYbIWjT04kQIP9sEmSLAfA6KZIszqnIlw==",
+      "path": "greendonut.data.primitives/16.0.9",
+      "hashPath": "greendonut.data.primitives.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4EzQ15jEQm9T4wXmVvUZ6redYw3kAhkqxlBq5r6wpV4gTEoTjNXNR7SBOF+hjORAtrBhV2WufKYcXzLp2jaAdg==",
+      "path": "hotchocolate/16.0.9",
+      "hashPath": "hotchocolate.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KJZvswOI8gANyuQNYa4LOrx34gPGdnBvA/92Q0/8tdS7sfjxpMacJcCPG2rLJupaLlOyrbKl1b3PiKlv460GnQ==",
+      "path": "hotchocolate.abstractions/16.0.9",
+      "hashPath": "hotchocolate.abstractions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.AspNetCore/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XXTNxGYGZUENN2w1bNP9b0AP+iroMGeYFwY3g+A+67X0FvtJADr665uz9WNKGbfZ0IiCaGcjIoOYhZLHwQK7ug==",
+      "path": "hotchocolate.aspnetcore/16.0.9",
+      "hashPath": "hotchocolate.aspnetcore.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.AspNetCore.Pipeline/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iE1w4rZgPVPGa4IuJGxyCsv6BryZpS43YfZ9K8BFbB06vZZXkC7nn1AxMdUezCciMSgtrx6TTnXLVflHm7cIyw==",
+      "path": "hotchocolate.aspnetcore.pipeline/16.0.9",
+      "hashPath": "hotchocolate.aspnetcore.pipeline.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Authorization/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xgrl+ynwyOh+kKocelg6MgkvspD03zQF2DLZLfpSCEi0i2Xv8gwmDGrqtk2ywmbDU5HWips0bFruiRP1RJ+S0Q==",
+      "path": "hotchocolate.authorization/16.0.9",
+      "hashPath": "hotchocolate.authorization.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Caching.Memory/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Lc/dScOdL86XxA6JqL2hXmw6YXNKIGWIduKoeR8JDNCIX5NkowXUuvtsVPZBJQwizJcaIQbb0P6gjyWf/m1ZIQ==",
+      "path": "hotchocolate.caching.memory/16.0.9",
+      "hashPath": "hotchocolate.caching.memory.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.CostAnalysis/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WvP8FLFLzXZnEvcgcAp4ZfxtFos02JKIK6Mm2QKCyhfbdAyBR7qHau5Mffm1vQuNXkeCw3YPGvmYWuVXpoHrYQ==",
+      "path": "hotchocolate.costanalysis/16.0.9",
+      "hashPath": "hotchocolate.costanalysis.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Execution.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZMdpoJkKMvjD5sQWT1XoAg6oTFhrtD2/3V7KCtabyl5IEmygCoPEPrTCbQpu1YUIACyDcZ2omQI2bFmr7OcyXQ==",
+      "path": "hotchocolate.execution.abstractions/16.0.9",
+      "hashPath": "hotchocolate.execution.abstractions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Execution.Configuration.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tw7bGrMA0K7Q3NzcOl0ohonnyDSz3DlKBh7P/sNH1tCdJ/Th8gs/mcTG1DCJeK3zpT8hwlB3hRQT7Jl7PmZy+w==",
+      "path": "hotchocolate.execution.configuration.abstractions/16.0.9",
+      "hashPath": "hotchocolate.execution.configuration.abstractions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Execution.Operation.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MqhEmoWThMVzTYYz26goDVFc8v4JSIio27zR0pVqlzMGn/JzpKZ/UBGCVYaB8XQut6gLRe6Yy6pExpRAoUNNEQ==",
+      "path": "hotchocolate.execution.operation.abstractions/16.0.9",
+      "hashPath": "hotchocolate.execution.operation.abstractions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Execution.Pipeline/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7AxPK3uJvmxYX7NJTZMMtE+rhZ18oOkR2d5KhK/Vx2ugGDl0vP5jUAaakxLu9Qq4fblrYyTwVPeehS3N3uxMMQ==",
+      "path": "hotchocolate.execution.pipeline/16.0.9",
+      "hashPath": "hotchocolate.execution.pipeline.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Execution.Projections/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9HNz5pNZbWom3e02tRuLORQ3JPIb6GFdpkEVN1YbctxdR6n9RExgVXQw3zIdh5T7j/T9QHA7tb/h70jXeyP3YQ==",
+      "path": "hotchocolate.execution.projections/16.0.9",
+      "hashPath": "hotchocolate.execution.projections.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Features/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ioyV5/iEO91JSNwIU1mjqySBsGR985BwyWAkJUd67ZP6gKy1ckceEg/oV6vdjdcY4JlfDhWTHVLy8KcHLhHcXQ==",
+      "path": "hotchocolate.features/16.0.9",
+      "hashPath": "hotchocolate.features.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Fusion.Language/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FDyMk5ofYzPecseOlXzyqHYmJSYC5CVDtQQ2SkrqkJHHIhh53HSj3JFvUVsx2ofxir6XjMWIFWY9KmFtjsFUAA==",
+      "path": "hotchocolate.fusion.language/16.0.9",
+      "hashPath": "hotchocolate.fusion.language.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Fusion.Utilities/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-18tn8OWzQg1tFojoOwUYzRAFr8U2jaV2l78DsX6WT1vAPkUDQk5bTkjFjObfTbJ9K9VhTzwM/A7n0edoZ3MH/g==",
+      "path": "hotchocolate.fusion.utilities/16.0.9",
+      "hashPath": "hotchocolate.fusion.utilities.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Language/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aPi7NQ2EKinCiLl8/0ZEFUQf1rTfwk5a+2FBb995gi3pAfd/EDHeoTBC6Lv0OVFQMAXft2VQfK5mKrfM95BP/A==",
+      "path": "hotchocolate.language/16.0.9",
+      "hashPath": "hotchocolate.language.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Language.SyntaxTree/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xr0JJ/QUcsuh6+qjYNNzzK7rcymJM0hSZb/Oz4JxwmWrXel48D/z7NVSVsyx2jAZcRk+2rblxLrKcdMJKlYv5A==",
+      "path": "hotchocolate.language.syntaxtree/16.0.9",
+      "hashPath": "hotchocolate.language.syntaxtree.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Language.Utf8/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ofddGv2wn2oCcqmFJfZFq3Q1VMHLRu4bedpWOo2ym1X+aXfeCY2aif80e2dd3FhZe8meN/H3NnHEN9uq+wpjZg==",
+      "path": "hotchocolate.language.utf8/16.0.9",
+      "hashPath": "hotchocolate.language.utf8.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Language.Visitors/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SDgNXD5gIkdw6cBG8hReV0lo8xjLLIs2DZ1sAH4q5Qc/CVrQSvaqDqvsEL+DkjnKmmygG8BO02QV5U0bhyJwLA==",
+      "path": "hotchocolate.language.visitors/16.0.9",
+      "hashPath": "hotchocolate.language.visitors.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Language.Web/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XlvInxqxhd8pM0CdIUAIcRiENNMyYjF74Wj/0MqDjTajVhE2zYzXEPl5a01er2FD+U7Gly/X7jJ9oYq1TMNGKA==",
+      "path": "hotchocolate.language.web/16.0.9",
+      "hashPath": "hotchocolate.language.web.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.PersistedOperations.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Qlu0jTWnTLpJND1ve/lF9Y3yBnCSXtJ8DsF/2PhmWPR4bkXjZwfpnfhLR2wkHcJG+oknaapFadGQum0Pmx0YMw==",
+      "path": "hotchocolate.persistedoperations.abstractions/16.0.9",
+      "hashPath": "hotchocolate.persistedoperations.abstractions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.PersistedOperations.Pipeline/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wV0yRoc+tVwSKwjY0d/hP45yVBADhr9xpQHrorDkvdG6ZDF9+q4H1jybQNZJaNfOy/Bcyrc2CKpAQgIMtPSS7g==",
+      "path": "hotchocolate.persistedoperations.pipeline/16.0.9",
+      "hashPath": "hotchocolate.persistedoperations.pipeline.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Primitives/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YeD/s/81bcjX7bDqkQESYSbrEZ0EUSXWpY2pluiUf4r6osiOst53HYB4+35AAqA1eHytjYqTiWnEKnc5mvR+dw==",
+      "path": "hotchocolate.primitives/16.0.9",
+      "hashPath": "hotchocolate.primitives.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Subscriptions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-71pugKBkHNG6IROUHV5ilCM3WmWPUmbQ53Xyo0YgBls52wYuG25t2DCvRSa+Nf+Eu9C7hD/c7ROLQWgKLjnzsQ==",
+      "path": "hotchocolate.subscriptions/16.0.9",
+      "hashPath": "hotchocolate.subscriptions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Subscriptions.InMemory/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7cNSe2jQyPbLxDHfN+/qv0zDc7yXVmcxn4fPEZTKioDaleUkW2V6Lld8heqswzO285dGTfusgSl+cT1ekITtUg==",
+      "path": "hotchocolate.subscriptions.inmemory/16.0.9",
+      "hashPath": "hotchocolate.subscriptions.inmemory.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Text.Json/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OLnV6hhg9XsiBKUObAijdOUvM5AgAqfIGxEi8HbNc3Ew3FWT6WbyC6/wdXP9zGRZLdDFPSYPz4UWyGcD3qOS3w==",
+      "path": "hotchocolate.text.json/16.0.9",
+      "hashPath": "hotchocolate.text.json.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Transport.Formatters/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QgtL4XqbJjxJWdYOwhHb/Nj2unZLZTaHD0Eo8TIetNHzZORZHOL1VIv9rWy+K7mGwNWZrnlNLy+vk9KnXRB1aQ==",
+      "path": "hotchocolate.transport.formatters/16.0.9",
+      "hashPath": "hotchocolate.transport.formatters.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Transport.Sockets/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eQQOHng+EycOGtbxSWMSKAIzu8Hvj+wFk9nAhsv5qOfMVKil+QZHzgbjBgJkb1BsYrL//nmHoAWaW2xOvELxug==",
+      "path": "hotchocolate.transport.sockets/16.0.9",
+      "hashPath": "hotchocolate.transport.sockets.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+rdvzfdlDArpay6dHRgpTR8DOC4YCQjxICBW/4Pxo912wUQZBpjltTAxe6Cvw1VzEvtJxF56k4l3ixQlMW8sBw==",
+      "path": "hotchocolate.types/16.0.9",
+      "hashPath": "hotchocolate.types.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.Abstractions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-et4E3LTwCQvQd7jChiCI5f5eEiZkVoa2lJOXKTozY4NrW+kyKbyF8UdLSbLGb5q1r4BCnFOkphknsiafuQP7Lw==",
+      "path": "hotchocolate.types.abstractions/16.0.9",
+      "hashPath": "hotchocolate.types.abstractions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.CursorPagination/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-auheVS5Cr8/w/f7rVDMWv5Q8nM18yk7U8L/2wizbAoHN8L1K1YhKbQFpn2SpMu1gsFT4OQXQqHLPALgze0RI1w==",
+      "path": "hotchocolate.types.cursorpagination/16.0.9",
+      "hashPath": "hotchocolate.types.cursorpagination.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.CursorPagination.Extensions/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-p+OX0ZdU8q1nGa8O10w5wYfJL2v0EoOUBmrUbcB8VdwEeejMBZOd9kpDrp37UnCps5ezcQnvoWaX+L5X2bLx4w==",
+      "path": "hotchocolate.types.cursorpagination.extensions/16.0.9",
+      "hashPath": "hotchocolate.types.cursorpagination.extensions.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.Errors/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZcdGxvn95hfZurzpUmpucq3G4sF69FTA6TPHrJlDIIgFx3iHJ/LudUHOklzNDjG3K2Km247nfcbzuc/SnpLxgg==",
+      "path": "hotchocolate.types.errors/16.0.9",
+      "hashPath": "hotchocolate.types.errors.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.Mutations/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xonzql0qKEmDkmUd03cRwXNLcknzvPvDqZm1oRFdGsOTOLzXwfLZCYzovPtf7dZnxyT3Q5ydudMPgxBybd0d7A==",
+      "path": "hotchocolate.types.mutations/16.0.9",
+      "hashPath": "hotchocolate.types.mutations.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.Queries/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oB7upsI8JBke5ya3RYrzNUDJsYuY74EHpVbSgXaFfyeKsjGuP5iiuIaB0DkAakxlagGGEb2LR63o891/viOqKw==",
+      "path": "hotchocolate.types.queries/16.0.9",
+      "hashPath": "hotchocolate.types.queries.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Types.Scalars.Upload/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OfZ+KpwhCABi7419IPWAWIBGMAw4bf7Zd4veP+YMDXlsC+V7nwxEdfhUhgCg/eMRp4eQRDfcjLnXo4ilcnVIXg==",
+      "path": "hotchocolate.types.scalars.upload/16.0.9",
+      "hashPath": "hotchocolate.types.scalars.upload.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Utilities/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-esnldYlf7cX0EB8HTpkVo60R82QX2JI6JSqGzrnziQzBd1Ow2g5sJxOwVdXw2pRgTroWo4sViGNv8HC2GAQPyQ==",
+      "path": "hotchocolate.utilities/16.0.9",
+      "hashPath": "hotchocolate.utilities.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Utilities.Base36/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fTPMXyy8G0PjRMgTFNNn62rG8Balasy1qu8yNTKK9LIKwxiXVNJXvWtsg1RuIQYvREghTrda0XIR/aT2WPepNA==",
+      "path": "hotchocolate.utilities.base36/16.0.9",
+      "hashPath": "hotchocolate.utilities.base36.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Utilities.Buffers/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OHIgKg9g4me71wwc0VNt6BQQKN3ut3up7CyNP8Q/tAsVvh5sfihNtwfUhxe2ttT3SYVvPvBQbfhIE8vYDlNYCg==",
+      "path": "hotchocolate.utilities.buffers/16.0.9",
+      "hashPath": "hotchocolate.utilities.buffers.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Utilities.DependencyInjection/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a7/pjj1B+m1QW7t0EqarcRtBkoQH50ZHcBnG3BVu2+ucTpRCjvAh2o5zgQvGh1+2JWNkFZ/S4F0TFvnc3cQbUQ==",
+      "path": "hotchocolate.utilities.dependencyinjection/16.0.9",
+      "hashPath": "hotchocolate.utilities.dependencyinjection.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Utilities.Tasks/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O5qejg1A9bdiDJ0qar4D85YdPiW75IGdKEi9MZgmDMZ3VqYoJjTmwdmY7mTxYu/rAIHMb8kGLIzk1aGUJ3eK9w==",
+      "path": "hotchocolate.utilities.tasks/16.0.9",
+      "hashPath": "hotchocolate.utilities.tasks.16.0.9.nupkg.sha512"
+    },
+    "HotChocolate.Validation/16.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xdV4q8+aRKP/fM2usiTRwiH8Vhct4j6T4bZfr8HReptJfGcriY1zgdcyZiimgsfT3HurjeWTmjt0tE8KCSpt/w==",
+      "path": "hotchocolate.validation/16.0.9",
+      "hashPath": "hotchocolate.validation.16.0.9.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.OpenApi/8.0.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tdgVJejEelJ13udqJW+fHw9ZVHI8LjdeYrWdoD+nlsnKU4SMajpmx1sQEoqzb1tr9oWdD87agIkB5+x7VO3Lkw==",
+      "path": "microsoft.aspnetcore.openapi/8.0.25",
+      "hashPath": "microsoft.aspnetcore.openapi.8.0.25.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BmANAnR5Xd4Oqw7yQ75xOAYODybZQRzdeNucg7kS5wWKd2PNnMdYtJ2Vciy0QLylRmv42DGl5+AFL9izA6F1Rw==",
+      "path": "microsoft.extensions.dependencyinjection/8.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.OpenApi/1.6.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tTaBT8qjk3xINfESyOPE2rIellPvB7qpVqiWiyA/lACVvz+xOGiXhFUfohcx82NLbi5avzLW0lx+s6oAqQijfw==",
+      "path": "microsoft.openapi/1.6.14",
+      "hashPath": "microsoft.openapi.1.6.14.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore/6.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+NB4UYVYN6AhDSjW0IJAd1AGD8V33gemFNLPaxKTtPkHB+HaKAKf9MGAEUPivEWvqeQfcKIw8lJaHq6LHljRuw==",
+      "path": "swashbuckle.aspnetcore/6.6.2",
+      "hashPath": "swashbuckle.aspnetcore.6.6.2.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.Swagger/6.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ovgPTSYX83UrQUWiS5vzDcJ8TEX1MAxBgDFMK45rC24MorHEPQlZAHlaXj/yth4Zf6xcktpUgTEBvffRQVwDKA==",
+      "path": "swashbuckle.aspnetcore.swagger/6.6.2",
+      "hashPath": "swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerGen/6.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zv4ikn4AT1VYuOsDCpktLq4QDq08e7Utzbir86M5/ZkRaLXbCPF11E1/vTmOiDzRTl0zTZINQU2qLKwTcHgfrA==",
+      "path": "swashbuckle.aspnetcore.swaggergen/6.6.2",
+      "hashPath": "swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerUI/6.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mBBb+/8Hm2Q3Wygag+hu2jj69tZW5psuv0vMRXY07Wy+Rrj40vRP8ZTbKBhs91r45/HXT4aY4z0iSBYx1h6JvA==",
+      "path": "swashbuckle.aspnetcore.swaggerui/6.6.2",
+      "hashPath": "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
+    },
+    "System.IO.Hashing/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ne1843evDugl0md7Fjzy6QjJrzsjh46ZKbhf8GwBXb5f/gw97J4bxMs0NQKifDuThh/f0bZ0e62NPl1jzTuRqA==",
+      "path": "system.io.hashing/8.0.0",
+      "hashPath": "system.io.hashing.8.0.0.nupkg.sha512"
+    },
+    "Yarp.ReverseProxy/2.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gxtkN3a+9biu9V9Zd5NaTO6VZWXAnS2mhQ0R/VXmSPoTuiQNZsakKikrKpDtKxrL5nUYzbRsHtl40WNq+ZBKKg==",
+      "path": "yarp.reverseproxy/2.3.0",
+      "hashPath": "yarp.reverseproxy.2.3.0.nupkg.sha512"
+    }
+  }
+}
